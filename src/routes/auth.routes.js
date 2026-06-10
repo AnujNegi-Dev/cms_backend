@@ -6,8 +6,8 @@ import authorize from "../middlewares/authorize.js";
 
 const router = express.Router();
 
-router.post("/register", register);
-router.post("/login", login);
+router.post("/ab-register", register);
+router.post("/ab-login", login);
 
 // Superadmin Only Routes
 router.post("/invite", auth, authorize("superadmin"), inviteTeamMember);
