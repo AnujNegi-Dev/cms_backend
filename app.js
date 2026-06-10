@@ -8,6 +8,13 @@ import { errorHandler } from './src/middlewares/errorHandler.js';
 import cors from "cors";
 
 const app = express();
+app.get("/", (req, res) => {
+    res.status(200).json({
+        success: true,
+        message: "CMS AB Backend is running successfully 🚀",
+        timestamp: new Date().toISOString()
+    });
+});
 
 app.use(cors({
     origin:"http://localhost:3000",
